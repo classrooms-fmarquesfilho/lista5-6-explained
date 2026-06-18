@@ -1,7 +1,7 @@
 # Lista 5+6 — Segurança da API (in-memory)
 
 **DIM0547 · Sprint 3** — autenticação, autorização e proteção contra abuso.
-**Sem banco de dados**: tudo roda em memória, o foco é segurança. Casa com `10b-slides.md` e `roteiro-gravacao.md`.
+**Sem banco de dados**: tudo roda em memória, o foco é segurança. 
 
 ## Como rodar
 
@@ -60,7 +60,7 @@ middleware/                auth (ex02), rate_limit (ex05)
 handler/                   auth (register/login/refresh/logout), notes (CRUD+ownership)
 ```
 
-## Testes (17, sem infraestrutura)
+## Testes
 
 ```bash
 go test ./... -v
